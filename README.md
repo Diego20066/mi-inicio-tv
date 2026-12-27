@@ -4,7 +4,7 @@ Pantalla de inicio para TV Box con Android 5 o superior: sin anuncios, manejable
 
 ![Vista previa](vista-previa.png)
 
-**Versión 1.5** · [Descargar MiInicioTV.apk](https://github.com/Diego20066/mi-inicio-tv/raw/main/MiInicioTV.apk)
+**Versión 1.6** · [Descargar MiInicioTV.apk](https://github.com/Diego20066/mi-inicio-tv/raw/main/MiInicioTV.apk)
 
 Paisajes hechos con panorámicas CC0 de [Poly Haven](https://polyhaven.com).
 
