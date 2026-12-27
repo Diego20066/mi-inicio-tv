@@ -1,6 +1,6 @@
 {
- "version": 7,
- "nombre": "1.6",
- "sha256": "6718ebc171e481aa6538a4aec70589fb19937db0fd543e9ac7458182675b0f1f",
- "novedades": "Búsqueda desde el teléfono, salvapantallas con tus fondos y actualizaciones desde el propio inicio."
+ "version": 8,
+ "nombre": "1.7",
+ "sha256": "053012e3f74d6baaacca1846c6b608286dc572532c4b9e4aee9896c8f059d0d5",
+ "novedades": "Asistente con Gemini (con tu clave), rutinas, tiempo de uso con límites y copia de ajustes."
 }
