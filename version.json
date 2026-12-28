@@ -1,6 +1,6 @@
 {
- "version": 8,
- "nombre": "1.7",
- "sha256": "053012e3f74d6baaacca1846c6b608286dc572532c4b9e4aee9896c8f059d0d5",
- "novedades": "Asistente con Gemini (con tu clave), rutinas, tiempo de uso con límites y copia de ajustes."
+ "version": 10,
+ "nombre": "1.8.1",
+ "sha256": "15b01b74c3013a5243639678e3c68b62e8864c0e72366dbbd1338b2f2a72567a",
+ "novedades": "Control del teléfono con puntero, teclado y control normal por separado. Corrige las flechas que dejaban de responder."
 }

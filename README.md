@@ -4,7 +4,7 @@ Pantalla de inicio para TV Box con **Android 5 o superior**: sin anuncios, pensa
 
 ![Vista previa](vista-previa.png)
 
-### [⬇ Descargar Mi Inicio TV 1.7](https://github.com/Diego20066/mi-inicio-tv/raw/main/MiInicioTV.apk)
+### [⬇ Descargar Mi Inicio TV 1.8.1](https://github.com/Diego20066/mi-inicio-tv/raw/main/MiInicioTV.apk)
 
 ## Qué ofrece
 
@@ -28,6 +28,7 @@ Para comprobar que la descarga está íntegra, compara su SHA-256 con el que apa
 
 | Versión | Novedades |
 |---|---|
+| 1.8.1 | Control del teléfono con puntero, teclado y control normal; flechas corregidas |
 | 1.7 | Asistente con Gemini, rutinas, tiempo de uso y copia de ajustes |
 | 1.6 | Búsqueda, salvapantallas y actualizaciones |
 | 1.5 | Control desde el teléfono |
